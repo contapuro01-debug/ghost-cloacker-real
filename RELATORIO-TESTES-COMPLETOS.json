@@ -1,0 +1,233 @@
+{
+  "timestamp": "2025-11-18T02:26:31.820Z",
+  "summary": {
+    "totalTests": 21,
+    "passedTests": 17,
+    "failedTests": 4,
+    "successRate": "81.0%",
+    "averageLatency": "204ms"
+  },
+  "byCategory": [
+    {
+      "category": "bots",
+      "total": 7,
+      "passed": 5,
+      "failed": 2
+    },
+    {
+      "category": "blacklist",
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "category": "country",
+      "total": 3,
+      "passed": 1,
+      "failed": 2
+    },
+    {
+      "category": "device",
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "category": "realUsers",
+      "total": 3,
+      "passed": 3,
+      "failed": 0
+    }
+  ],
+  "detailedResults": [
+    {
+      "name": "🤖 Bot: Facebook Crawler",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 785,
+      "reason": "Bot detected via User-Agent: Facebook External Hit"
+    },
+    {
+      "name": "🤖 Bot: Google Crawler",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 248,
+      "reason": "Bot detected via User-Agent: Google Bot"
+    },
+    {
+      "name": "🤖 Bot: TikTok Crawler",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 203,
+      "reason": "Bot detected via User-Agent: ByteSpider (TikTok Crawler)"
+    },
+    {
+      "name": "🤖 Bot: HeadlessChrome",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 124,
+      "reason": "Bot detected via User-Agent: Headless Chrome"
+    },
+    {
+      "name": "🤖 Bot: PhantomJS",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 143,
+      "reason": "Bot detected via User-Agent: PhantomJS"
+    },
+    {
+      "name": "🤖 Bot: Selenium",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "offer",
+      "success": false,
+      "latency": 562,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "🤖 Bot: Puppeteer",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "offer",
+      "success": false,
+      "latency": 148,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "🚫 IP: AWS (Blacklist)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 147,
+      "reason": "IP from cloud provider (AWS) with suspicious User-Agent"
+    },
+    {
+      "name": "🚫 IP: Google Cloud (Blacklist)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 166,
+      "reason": "IP belongs to Google crawler range (34.64.4.1)"
+    },
+    {
+      "name": "🚫 IP: Azure (Blacklist)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 133,
+      "reason": "IP from cloud provider (AWS) with suspicious User-Agent"
+    },
+    {
+      "name": "🚫 IP: DigitalOcean (Blacklist)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 131,
+      "reason": "IP from cloud provider (DigitalOcean) with suspicious User-Agent"
+    },
+    {
+      "name": "🌍 Filtro País: BR (Pass)",
+      "slug": "test-filter-country-br",
+      "expectedOutcome": "offer",
+      "actualOutcome": "safe",
+      "success": false,
+      "latency": 156,
+      "reason": "FILTRO BLOQUEOU: País \"Unknown\" não permitido. Permitidos: BR"
+    },
+    {
+      "name": "🌍 Filtro País: BR (Fail - US IP)",
+      "slug": "test-filter-country-br",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 142,
+      "reason": "FILTRO BLOQUEOU: País \"Unknown\" não permitido. Permitidos: BR"
+    },
+    {
+      "name": "🌍 Filtro País: US/UK (Pass - US IP)",
+      "slug": "test-filter-country-us-uk",
+      "expectedOutcome": "offer",
+      "actualOutcome": "safe",
+      "success": false,
+      "latency": 320,
+      "reason": "FILTRO BLOQUEOU: País \"Unknown\" não permitido. Permitidos: US, UK"
+    },
+    {
+      "name": "📱 Filtro Device: Mobile (Pass)",
+      "slug": "test-filter-device-mobile",
+      "expectedOutcome": "offer",
+      "actualOutcome": "offer",
+      "success": true,
+      "latency": 132,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "📱 Filtro Device: Mobile (Fail - Desktop UA)",
+      "slug": "test-filter-device-mobile",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 117,
+      "reason": "FILTRO BLOQUEOU: Dispositivo \"desktop\" não permitido. Permitidos: mobile"
+    },
+    {
+      "name": "💻 Filtro Device: Desktop (Pass)",
+      "slug": "test-filter-device-desktop",
+      "expectedOutcome": "offer",
+      "actualOutcome": "offer",
+      "success": true,
+      "latency": 133,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "💻 Filtro Device: Desktop (Fail - Mobile UA)",
+      "slug": "test-filter-device-desktop",
+      "expectedOutcome": "safe",
+      "actualOutcome": "safe",
+      "success": true,
+      "latency": 129,
+      "reason": "FILTRO BLOQUEOU: Dispositivo \"mobile\" não permitido. Permitidos: desktop"
+    },
+    {
+      "name": "✅ Usuário Real: iPhone (Pass)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "offer",
+      "actualOutcome": "offer",
+      "success": true,
+      "latency": 124,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "✅ Usuário Real: Android (Pass)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "offer",
+      "actualOutcome": "offer",
+      "success": true,
+      "latency": 113,
+      "reason": "Appears to be human"
+    },
+    {
+      "name": "✅ Usuário Real: Chrome Desktop (Pass)",
+      "slug": "test-no-filters",
+      "expectedOutcome": "offer",
+      "actualOutcome": "offer",
+      "success": true,
+      "latency": 119,
+      "reason": "Appears to be human"
+    }
+  ]
+}

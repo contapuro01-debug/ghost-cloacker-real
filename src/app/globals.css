@@ -1,0 +1,322 @@
+/* Updated: 2025-11-19T13:18:27.806Z */
+/* Updated: 2025-11-19T13:04:27.755Z */
+/* Updated: 2025-11-18T20:17:18.991Z */
+/* Updated: 2025-11-18T19:57:40.099Z */
+/* Updated: 2025-11-18T19:32:42.126Z */
+/* Updated: 2025-11-18T02:16:22.288Z */
+/* Updated: 2025-11-18T01:50:56.472Z */
+/* Updated: 2025-11-18T00:50:20.712Z */
+/* Updated: 2025-11-18T00:38:24.254Z */
+/* Updated: 2025-11-18T00:30:24.357Z */
+/* Updated: 2025-11-18T00:23:30.801Z */
+/* Updated: 2025-11-18T00:13:18.440Z */
+/* Updated: 2025-11-18T00:02:46.882Z */
+/* Updated: 2025-11-17T22:17:39.957Z */
+/* Updated: 2025-11-17T21:34:25.186Z */
+/* Updated: 2025-11-17T21:21:32.146Z */
+/* Updated: 2025-11-17T20:44:40.651Z */
+/* Updated: 2025-11-17T19:31:50.592Z */
+/* Updated: 2025-11-17T18:52:24.750Z */
+/* Updated: 2025-11-17T18:47:27.547Z */
+/* Updated: 2025-11-17T18:41:54.934Z */
+/* Updated: 2025-11-17T18:37:21.981Z */
+/* Updated: 2025-11-17T18:10:29.102Z */
+/* Updated: 2025-11-17T17:53:20.412Z */
+/* Updated: 2025-11-17T17:41:32.422Z */
+/* Updated: 2025-11-17T17:30:36.581Z */
+/* Updated: 2025-11-17T17:23:26.373Z */
+/* Updated: 2025-11-17T17:19:59.107Z */
+/* Updated: 2025-11-17T17:06:46.383Z */
+/* Updated: 2025-11-17T17:01:27.877Z */
+/* Updated: 2025-11-17T16:43:35.342Z */
+/* Updated: 2025-11-17T16:27:18.382Z */
+/* Updated: 2025-11-17T16:02:49.467Z */
+/* Updated: 2025-11-17T15:38:00.852Z */
+/* Updated: 2025-11-17T14:57:12.222Z */
+/* Updated: 2025-11-17T14:47:57.301Z */
+/* Updated: 2025-11-17T14:44:19.201Z */
+/* Updated: 2025-11-17T14:43:42.392Z */
+/* Updated: 2025-11-17T14:41:49.784Z */
+/* Updated: 2025-11-17T13:48:41.522Z */
+/* Updated: 2025-11-17T13:47:56.346Z */
+/* Updated: 2025-11-14T21:55:38.239Z */
+/* Updated: 2025-11-14T21:50:05.761Z */
+/* Updated: 2025-11-12T19:51:53.306Z */
+/* Updated: 2025-11-12T19:00:08.251Z */
+/* Updated: 2025-11-12T18:59:54.934Z */
+/* Updated: 2025-11-12T18:59:22.669Z */
+/* Updated: 2025-11-12T18:48:32.861Z */
+/* Updated: 2025-11-12T17:45:48.713Z */
+/* Updated: 2025-11-11T18:51:29.935Z */
+/* Updated: 2025-11-11T02:22:46.619Z */
+/* Updated: 2025-11-11T01:27:47.863Z */
+/* Updated: 2025-11-11T01:23:39.798Z */
+/* Updated: 2025-11-11T01:21:50.505Z */
+/* Updated: 2025-11-11T00:41:11.736Z */
+/* Updated: 2025-11-11T00:26:51.224Z */
+/* Updated: 2025-11-11T00:24:02.577Z */
+/* Updated: 2025-11-11T00:08:27.576Z */
+/* Updated: 2025-11-10T21:26:57.420Z */
+/* Updated: 2025-11-10T20:01:08.218Z */
+/* Updated: 2025-11-10T19:40:25.809Z */
+/* Updated: 2025-11-10T19:37:25.561Z */
+/* Updated: 2025-11-10T19:31:36.681Z */
+/* Updated: 2025-11-10T19:30:52.082Z */
+/* Updated: 2025-11-10T19:29:13.025Z */
+/* Updated: 2025-11-10T19:12:37.064Z */
+/* Updated: 2025-11-10T19:00:21.280Z */
+/* Updated: 2025-11-08T20:09:38.603Z */
+/* Updated: 2025-11-08T02:40:43.803Z */
+/* Updated: 2025-11-08T01:37:38.510Z */
+/* Updated: 2025-11-08T01:22:14.131Z */
+/* Updated: 2025-11-07T16:46:47.992Z */
+/* Updated: 2025-11-07T15:44:50.842Z */
+/* Updated: 2025-11-07T15:29:47.275Z */
+/* Updated: 2025-11-07T15:26:51.540Z */
+/* Updated: 2025-11-07T13:45:13.449Z */
+/* Updated: 2025-11-07T13:42:09.983Z */
+/* Updated: 2025-11-07T03:35:46.805Z */
+/* Updated: 2025-11-07T03:11:02.864Z */
+/* Updated: 2025-11-07T03:02:35.467Z */
+/* Updated: 2025-11-07T02:30:12.404Z */
+/* Updated: 2025-11-06T16:45:06.444Z */
+/* Updated: 2025-11-06T15:59:41.057Z */
+/* Updated: 2025-11-06T15:58:27.998Z */
+/* Updated: 2025-11-06T15:56:21.768Z */
+/* Updated: 2025-11-06T12:21:50.910Z */
+/* Updated: 2025-11-06T01:04:50.510Z */
+/* Updated: 2025-11-06T00:59:17.831Z */
+/* Updated: 2025-11-06T00:48:18.467Z */
+/* Updated: 2025-11-06T00:41:16.238Z */
+/* Updated: 2025-11-06T00:21:57.755Z */
+/* Updated: 2025-11-05T23:39:01.908Z */
+/* Updated: 2025-11-05T23:21:20.604Z */
+/* Updated: 2025-11-05T22:24:48.721Z */
+/* Updated: 2025-11-05T22:21:50.290Z */
+/* Updated: 2025-11-05T22:17:03.712Z */
+/* Updated: 2025-11-05T22:08:24.287Z */
+/* Updated: 2025-11-05T21:13:36.455Z */
+/* Updated: 2025-11-05T20:53:46.959Z */
+/* Updated: 2025-11-05T20:34:20.305Z */
+/* Updated: 2025-11-05T20:11:55.861Z */
+/* Updated: 2025-11-05T19:55:31.900Z */
+/* Updated: 2025-11-05T19:55:21.331Z */
+/* Updated: 2025-11-05T19:54:46.495Z */
+/* Updated: 2025-11-05T19:54:25.243Z */
+/* Updated: 2025-11-05T19:45:28.534Z */
+/* Updated: 2025-11-05T17:42:12.171Z */
+/* Updated: 2025-11-05T16:22:33.296Z */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Paleta Ghost - Azul Navy Profundo + Roxo Vibrante */
+  --background: oklch(0.12 0.03 250);
+  --foreground: oklch(0.98 0.01 250);
+  --card: oklch(0.15 0.03 250);
+  --card-foreground: oklch(0.98 0.01 250);
+  --popover: oklch(0.14 0.03 250);
+  --popover-foreground: oklch(0.98 0.01 250);
+  
+  /* Primary: Roxo/Magenta vibrante do logo */
+  --primary: oklch(0.65 0.28 300);
+  --primary-foreground: oklch(0.98 0.01 250);
+  
+  /* Secondary: Azul médio */
+  --secondary: oklch(0.25 0.05 250);
+  --secondary-foreground: oklch(0.98 0.01 250);
+  
+  --muted: oklch(0.22 0.04 250);
+  --muted-foreground: oklch(0.65 0.02 250);
+  
+  /* Accent: Roxo mais vibrante para destaques */
+  --accent: oklch(0.70 0.30 295);
+  --accent-foreground: oklch(0.98 0.01 250);
+  
+  --destructive: oklch(0.58 0.22 25);
+  --destructive-foreground: oklch(0.98 0.01 250);
+  
+  --success: oklch(0.65 0.20 145);
+  --success-foreground: oklch(0.12 0.03 250);
+  
+  --warning: oklch(0.75 0.15 75);
+  --warning-foreground: oklch(0.12 0.03 250);
+  
+  --border: oklch(0.25 0.04 250);
+  --input: oklch(0.25 0.04 250);
+  --ring: oklch(0.65 0.28 300);
+  
+  --chart-1: oklch(0.65 0.28 300);
+  --chart-2: oklch(0.70 0.30 295);
+  --chart-3: oklch(0.65 0.20 145);
+  --chart-4: oklch(0.75 0.15 75);
+  --chart-5: oklch(0.58 0.22 25);
+  
+  --radius: 0.5rem;
+  
+  --sidebar: oklch(0.15 0.03 250);
+  --sidebar-foreground: oklch(0.98 0.01 250);
+  --sidebar-primary: oklch(0.65 0.28 300);
+  --sidebar-primary-foreground: oklch(0.98 0.01 250);
+  --sidebar-accent: oklch(0.25 0.05 250);
+  --sidebar-accent-foreground: oklch(0.98 0.01 250);
+  --sidebar-border: oklch(0.25 0.04 250);
+  --sidebar-ring: oklch(0.65 0.28 300);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Animações customizadas para a homepage */
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  animation: gradient 3s ease infinite;
+  background-size: 200% 200%;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s ease-out both;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: popIn 0.5s ease-out both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gradient,
+  .animate-fade-up,
+  .animate-pop-in,
+  .animate-fade-in {
+    animation: none !important;
+  }
+}
+
+/* Hide Next.js error overlay portal */
+nextjs-portal {
+  display: none !important;
+}
