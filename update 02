@@ -1,0 +1,8 @@
+# 1. Adicionar todas as mudanças
+git add .
+
+# 2. Fazer commit
+git commit -m "fix: corrigir tipagem de rotas dinâmicas para Next.js 15"
+
+# 3. Fazer push (forçar se necessário)
+git push origin main --force
